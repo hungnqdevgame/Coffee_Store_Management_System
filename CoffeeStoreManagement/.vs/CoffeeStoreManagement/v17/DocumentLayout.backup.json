@@ -1,0 +1,583 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\implement\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\materialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\foodrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\foodcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\coffeetablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\billrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\billinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\services\\foodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\dto\\fooddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\entities\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\ifoodrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\icoffeetablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|d:\\project\\windown form project\\coffeestoremanagement\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|d:\\project\\windown form project\\coffeestoremanagement\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|solutionrelative:form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|d:\\project\\windown form project\\coffeestoremanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F601EE27-CCF2-4E87-8851-348818B5EB83}|CoffeeStoreManagement.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\irecipeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\imaterialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\ifoodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\ifoodcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\ibillinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\icoffeetableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\ibillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F90D29-2B7D-4EFB-A33A-270FE11DD4D4}|..\\BLL\\BLL.csproj|d:\\project\\windown form project\\bll\\iservices\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\ibillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\ibillinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\ireciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\imaterialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\irepository\\ifoodcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\entities\\foodcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F3AD27-42FD-412F-81AC-996DD9DD4C64}|..\\DAL\\DAL.csproj|d:\\project\\windown form project\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoodRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\FoodRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\FoodRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\FoodRepository.cs*",
+              "RelativeToolTip": "..\\DAL\\Repository\\FoodRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:31:39.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MaterialRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\MaterialRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\MaterialRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\MaterialRepository.cs*",
+              "RelativeToolTip": "..\\DAL\\Repository\\MaterialRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:32:32.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecipeRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\RecipeRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\RecipeRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\RecipeRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repository\\RecipeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:32:17.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\UnitOfWork.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "..\\DAL\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:34:07.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Implement\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Implement\\GenericRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Implement\\GenericRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Implement\\GenericRepository.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAEwE0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:10:49.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FoodCategoryRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\FoodCategoryRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\FoodCategoryRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\FoodCategoryRepository.cs*",
+              "RelativeToolTip": "..\\DAL\\Repository\\FoodCategoryRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:31:21.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CoffeeTableRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\CoffeeTableRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\CoffeeTableRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\CoffeeTableRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repository\\CoffeeTableRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:30:51.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BillRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\BillRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\BillRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\BillRepository.cs*",
+              "RelativeToolTip": "..\\DAL\\Repository\\BillRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:30:44.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BillInfoRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\BillInfoRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\BillInfoRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\BillInfoRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repository\\BillInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:30:20.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Repository\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repository\\AccountRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Repository\\AccountRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repository\\AccountRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:29:56.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IAccountRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IAccountRepository.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IAccountRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:24:36.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FoodService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\Services\\FoodService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\FoodService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\Services\\FoodService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\FoodService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:11:15.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IUnitOfWork.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:26:38.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FoodDto.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\Dto\\FoodDto.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Dto\\FoodDto.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\Dto\\FoodDto.cs",
+              "RelativeToolTip": "..\\BLL\\Dto\\FoodDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:14:00.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Food.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Entities\\Food.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Food.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Entities\\Food.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:25:26.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICoffeeTableRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\ICoffeeTableRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\ICoffeeTableRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\ICoffeeTableRepository.cs*",
+              "RelativeToolTip": "..\\DAL\\IRepository\\ICoffeeTableRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:25:11.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.cs [Design]*",
+              "RelativeToolTip": "Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T09:23:50.997Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IFoodRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IFoodRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IFoodRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IFoodRepository.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IFoodRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:25:37.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.Designer.cs*",
+              "RelativeToolTip": "Form1.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:56:31.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.cs*",
+              "RelativeToolTip": "Form1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:06:03.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IFoodService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IFoodService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\IFoodService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IFoodService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\IFoodService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:51:56.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ICoffeeTableService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\ICoffeeTableService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\ICoffeeTableService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\ICoffeeTableService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\ICoffeeTableService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:52:30.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IFoodCategoryService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IFoodCategoryService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\IFoodCategoryService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IFoodCategoryService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\IFoodCategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:53:01.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "D:\\Project\\Windown Form Project\\CoffeeStoreManagement\\Form1.resx*",
+              "RelativeToolTip": "Form1.resx*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-15T14:56:27.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IMaterialService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IMaterialService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\IMaterialService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IMaterialService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\IMaterialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:53:21.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IRecipeService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IRecipeService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\IRecipeService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IRecipeService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\IRecipeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:53:53.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IBillInfoService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IBillInfoService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\IBillInfoService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IBillInfoService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\IBillInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:51:46.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IBillService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IBillService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\IBillService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IBillService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\IBillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:51:39.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAccountService.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IAccountService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\IServices\\IAccountService.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\BLL\\IServices\\IAccountService.cs",
+              "RelativeToolTip": "..\\BLL\\IServices\\IAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:50:39.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IBillInfoRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IBillInfoRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IBillInfoRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IBillInfoRepository.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IBillInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:25:27.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IBillRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IBillRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IBillRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IBillRepository.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IBillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:24:54.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IRecipeRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IRecipeRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IRecipeRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IRecipeRepository.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IRecipeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:26:21.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IMaterialRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IMaterialRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IMaterialRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IMaterialRepository.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IMaterialRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:26:05.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IFoodCategoryRepository.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IFoodCategoryRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\IRepository\\IFoodCategoryRepository.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\IRepository\\IFoodCategoryRepository.cs",
+              "RelativeToolTip": "..\\DAL\\IRepository\\IFoodCategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:25:54.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FoodCategory.cs",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\Entities\\FoodCategory.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\FoodCategory.cs",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\Entities\\FoodCategory.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\FoodCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:25:24.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "D:\\Project\\Windown Form Project\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "..\\DAL\\DAL.csproj",
+              "ToolTip": "D:\\Project\\Windown Form Project\\DAL\\DAL.csproj",
+              "RelativeToolTip": "..\\DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T12:16:51.687Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

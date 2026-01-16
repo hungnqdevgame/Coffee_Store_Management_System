@@ -1,0 +1,15 @@
+D:\Project\Windown Form Project\BLL\bin\Debug\net8.0\BLL.deps.json
+D:\Project\Windown Form Project\BLL\bin\Debug\net8.0\BLL.dll
+D:\Project\Windown Form Project\BLL\bin\Debug\net8.0\BLL.pdb
+D:\Project\Windown Form Project\BLL\bin\Debug\net8.0\DAL.dll
+D:\Project\Windown Form Project\BLL\bin\Debug\net8.0\DAL.pdb
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.csproj.AssemblyReference.cache
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.AssemblyInfoInputs.cache
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.AssemblyInfo.cs
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.csproj.CoreCompileInputs.cache
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.csproj.Up2Date
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.dll
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\refint\BLL.dll
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\BLL.pdb
+D:\Project\Windown Form Project\BLL\obj\Debug\net8.0\ref\BLL.dll

@@ -1,0 +1,14 @@
+D:\Project\Windown Form Project\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\Project\Windown Form Project\DAL\bin\Debug\net8.0\DAL.runtimeconfig.json
+D:\Project\Windown Form Project\DAL\bin\Debug\net8.0\DAL.dll
+D:\Project\Windown Form Project\DAL\bin\Debug\net8.0\DAL.pdb
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.dll
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.pdb
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
+D:\Project\Windown Form Project\DAL\obj\Debug\net8.0\ref\DAL.dll
